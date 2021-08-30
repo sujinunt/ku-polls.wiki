@@ -1,5 +1,5 @@
 ## Goal
-The ku-polls web application can displays all the polls question. Also, users can submit poll vote to other users polls question.
+The ku-polls web application can displays all the polls question. Also, users can submit poll vote.
 ## Features
 1. Admin can create polls question.
 2. Admin can edit polls question.
