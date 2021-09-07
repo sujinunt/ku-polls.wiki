@@ -10,3 +10,4 @@ The web application created with django that admin can create polls for other us
 
 Iteration
 * [Iteration 1](https://github.com/sujinunt/ku-polls/wiki/Iteration-1)
+* [Iteration 2](https://github.com/sujinunt/ku-polls/wiki/Iteration-2)
